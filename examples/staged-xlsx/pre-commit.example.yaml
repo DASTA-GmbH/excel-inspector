@@ -1,0 +1,13 @@
+# Add this repo entry under "repos" in your configuration.
+# Keep the program in tools/staged-xlsx/ at the root of your repository.
+repos:
+  - repo: local
+    hooks:
+      - id: staged-xlsx
+        name: Check staged XLSX workbooks
+        language: python
+        entry: python -I tools/staged-xlsx/staged_xlsx.py
+        additional_dependencies: [dasta-excel-inspector==0.1.0, defusedxml==0.7.1]
+        pass_filenames: false
+        always_run: true
+        stages: [pre-commit]

@@ -1,0 +1,6 @@
+#!/bin/sh
+# SPDX-License-Identifier: Apache-2.0
+# For an isolated POSIX demo only. Never source files from the worktree.
+set -eu
+here=$(CDPATH='' cd -P "$(dirname "$0")" && pwd)
+exec "$here/../venv/bin/python" -I "$here/staged_xlsx.py"

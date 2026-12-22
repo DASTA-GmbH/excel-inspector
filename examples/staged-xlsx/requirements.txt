@@ -1,0 +1,2 @@
+dasta-excel-inspector==0.1.0 --hash=sha256:0a811c675b8f6b8ffdbc595c6d5acb8a69228b3a522ec519eff60fc4606d41c6
+defusedxml==0.7.1 --hash=sha256:a352e7e428770286cc899e2542b6cdaedb2b4953ff269a210103ec58f6198a61
