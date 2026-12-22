@@ -10,6 +10,8 @@ Die [Beispieldatei](examples/example.xlsx) enthält vier Hinweise. Auf Blatt 1 s
 
 ## Lokal verwenden
 
+Für die eigene Webanwendung gibt es das [Browser-Modul mit TypeScript-Typen und Tests](browser/README.de.md).
+
 Öffnen Sie web/de.html in einem aktuellen Browser mit DecompressionStream für deflate-raw. Alternativ starten Sie im Projektverzeichnis einen lokalen Webserver mit `python3 -m http.server 8765 --bind 127.0.0.1 --directory web` und öffnen http://127.0.0.1:8765/de.html. Beide Beispiele sind eingebettet. Die Prüfung sendet keine Daten ins Netz, folgt keinen Verweisen und berechnet keine Formeln.
 
 Ab Python 3.10 lässt sich das Paket in einer eigenen Umgebung installieren. Es benötigt defusedxml. Auf GitHub steht auch ein Wheel bereit.

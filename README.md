@@ -14,6 +14,8 @@ Before sharing a workbook, check what a recipient might uncover. This read-only 
 
 ## Browser
 
+For the browser ES module, TypeScript declarations and integration tests, see the [browser package](https://github.com/DASTA-GmbH/excel-inspector/tree/main/browser).
+
 Open web/index.html from this repository in a current browser with DecompressionStream support for deflate-raw, or serve the files on localhost.
 
 ```sh

@@ -1,0 +1,29 @@
+{
+  "name": "dasta-excel-inspector",
+  "version": "0.1.0",
+  "description": "Check XLSX files locally in a browser for hidden worksheets, rows, columns and classic cell notes.",
+  "license": "Apache-2.0",
+  "author": "DASTA GmbH",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "browser": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "sideEffects": false,
+  "types": "./index.d.ts",
+  "files": ["index.js", "index.d.ts", "README.de.md"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DASTA-GmbH/excel-inspector.git",
+    "directory": "browser"
+  },
+  "bugs": {"url": "https://github.com/DASTA-GmbH/excel-inspector/issues"},
+  "homepage": "https://www.dasta-gmbh.de/en/insights/excel-inspector/",
+  "keywords": ["xlsx", "spreadsheet", "browser", "hidden-sheets", "cell-notes"],
+  "publishConfig": {"access": "public", "registry": "https://registry.npmjs.org/"},
+  "scripts": {"test": "node test/browser.mjs"},
+  "devDependencies": {"playwright": "1.66.1"}
+}
