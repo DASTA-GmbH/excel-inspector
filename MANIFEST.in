@@ -1,0 +1,4 @@
+include README.de.md
+recursive-include web *.html *.css *.js
+recursive-include examples *.xlsx
+recursive-include tests *.py

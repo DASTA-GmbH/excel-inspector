@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; form-action 'none'; base-uri 'none'">
+<title>Excel Inspector | DASTA</title>
+<link rel="stylesheet" href="inspector.css"><link rel="stylesheet" href="demo.css">
+<script defer src="inspector.js"></script><script defer src="samples.js"></script><script defer src="ui.js"></script></head>
+<body><main><h1>Excel Inspector</h1>
+<section class="xi" id="xi" aria-labelledby="xi-label">
+<div class="xi-box">
+<h2 id="xi-label">What else is in the workbook?</h2>
+<p>Find sheets, rows and columns marked as hidden and cells with classic notes. Locations use sheet order, including hidden sheets. The file stays in this browser.</p>
+<input data-xi="input" type="file" accept=".xlsx" hidden>
+<div class="xi-actions">
+<button type="button" data-xi="pick">Choose XLSX</button>
+<button type="button" data-xi="example">Try example</button>
+<button type="button" data-xi="values">Check control</button>
+<button type="button" data-xi="reset">Clear</button>
+</div>
+<noscript>Enable JavaScript for this local check.</noscript>
+<p data-xi="status" role="status" aria-live="polite"></p>
+<div data-xi="output" hidden>
+<table data-xi="table"><thead><tr><th scope="col">Sheet</th><th scope="col">Finding</th><th scope="col">Location</th></tr></thead><tbody data-xi="list"></tbody></table>
+<p data-xi="note"></p>
+</div></div></section>
+<p>Conventional unencrypted .xlsx files only, up to 10 MiB. No formula evaluation, editing or approval for release. Modern threaded comments are unsupported.</p>
+<p>The sample has four findings. Its second sheet is marked veryHidden. The control file is a different workbook.</p>
+<a href="de.html" lang="de">Deutsch</a></main></body></html>
