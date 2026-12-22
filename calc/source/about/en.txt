@@ -1,0 +1,1 @@
+In Calc, use Tools → Add-Ons to select a saved XLSX. Lists hidden sheets, rows, column ranges and classic cell notes. Unsaved changes are excluded. No result can certify a workbook for sharing. Unsigned extension for Linux with Python UNO.

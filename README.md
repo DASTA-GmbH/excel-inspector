@@ -6,6 +6,10 @@
 
 Before sharing a workbook, check what a recipient might uncover. This read-only tool reports worksheets marked hidden or veryHidden, column ranges and rows marked hidden, and the coordinates of classic cell notes. The report uses one-based sheet positions in workbook order, including hidden sheets. It omits filenames, sheet titles, cell contents and note text.
 
+## LibreOffice Calc
+
+[Check saved XLSX files from the Calc menu](https://github.com/DASTA-GmbH/excel-inspector/blob/main/calc/README.md). The Linux guide covers installation with Python UNO, four findings and a control workbook.
+
 ## Two-minute exercise
 
 1. Open [the example](https://github.com/DASTA-GmbH/excel-inspector/blob/main/examples/example.xlsx) in the inspector. It contains a note at B2, a hidden column C, a hidden row 4 and a veryHidden second worksheet.

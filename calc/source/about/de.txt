@@ -1,0 +1,1 @@
+In Calc unter Extras → Plug-ins eine gespeicherte XLSX auswählen. Zeigt ausgeblendete Blätter, Zeilen, Spaltenbereiche und klassische Zellnotizen. Ungespeicherte Änderungen sind nicht enthalten. Ein leerer Bericht erteilt keine Freigabe. Für Linux mit Python-UNO. Die Erweiterung ist nicht signiert.

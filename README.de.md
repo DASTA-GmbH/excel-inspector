@@ -4,6 +4,10 @@
 
 Welche Informationen stecken noch in der Mappe, wenn die sichtbare Tabelle schon fertig ist? Das Werkzeug nennt als ausgeblendet markierte Blätter, Zeilen und Spaltenbereiche sowie die Position klassischer Zellnotizen. Es zählt auch versteckte Blätter in der Reihenfolge der Mappe mit. Die Ausgabe enthält Blattnummern und Fundorte. Dateinamen, Blattnamen, Zellwerte und Notiztexte bleiben außen vor.
 
+## LibreOffice Calc
+
+[Gespeicherte XLSX-Dateien über das Calc-Menü prüfen](https://github.com/DASTA-GmbH/excel-inspector/blob/main/calc/DE.md). Die Anleitung für Linux mit Python-UNO zeigt Installation, vier Fundstellen und eine Gegenprobe.
+
 ## Zwei Arbeitsmappen vergleichen
 
 Die [Beispieldatei](examples/example.xlsx) enthält vier Hinweise. Auf Blatt 1 sind Spalte C und Zeile 4 verborgen, an B2 steht eine Notiz. Das zweite Blatt trägt den Status veryHidden. Die [Kontrolldatei](examples/values.xlsx) enthält nur die ausgewählten Werte auf einem Blatt. Prüfen Sie die Freigabe einer eigenen Empfängerfassung immer gesondert.

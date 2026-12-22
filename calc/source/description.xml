@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<description xmlns="http://openoffice.org/extensions/description/2006"
+             xmlns:xlink="http://www.w3.org/1999/xlink"
+             xmlns:lo="http://libreoffice.org/extensions/description/2011">
+  <identifier value="de.dasta.calc.xlsx"/>
+  <version value="0.1.0"/>
+  <dependencies>
+    <lo:LibreOffice-minimal-version value="26.8" lo:name="LibreOffice 26.8"/>
+  </dependencies>
+  <display-name>
+    <name lang="en">DASTA XLSX Inspector for Calc</name>
+    <name lang="de">DASTA XLSX Inspector für Calc</name>
+  </display-name>
+  <publisher>
+    <name lang="en" xlink:href="https://www.dasta-gmbh.de/en/insights/excel-inspector/">DASTA GmbH</name>
+    <name lang="de" xlink:href="https://www.dasta-gmbh.de/wissen/excel-inspector/">DASTA GmbH</name>
+  </publisher>
+  <extension-description>
+    <src lang="en" xlink:href="about/en.txt"/>
+    <src lang="de" xlink:href="about/de.txt"/>
+  </extension-description>
+</description>
