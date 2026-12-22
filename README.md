@@ -1,13 +1,15 @@
 # Excel Inspector
 
-[Deutsch](README.de.md) · [Local browser tool](https://www.dasta-gmbh.de/en/insights/excel-inspector/) · [Releases](https://github.com/DASTA-GmbH/excel-inspector/releases)
+**Python distribution** · `dasta-excel-inspector` for Python 3.10 or later. [Source files and examples](https://github.com/DASTA-GmbH/excel-inspector) · [Tested GitHub release](https://github.com/DASTA-GmbH/excel-inspector/releases/tag/v0.1.0). Run the repository commands below from a checkout.
+
+[Deutsch](https://github.com/DASTA-GmbH/excel-inspector/blob/main/README.de.md) · [Local browser tool](https://www.dasta-gmbh.de/en/insights/excel-inspector/) · [Releases](https://github.com/DASTA-GmbH/excel-inspector/releases)
 
 Before sharing a workbook, check what a recipient might uncover. This read-only tool reports worksheets marked hidden or veryHidden, column ranges and rows marked hidden, and the coordinates of classic cell notes. The report uses one-based sheet positions in workbook order, including hidden sheets. It omits filenames, sheet titles, cell contents and note text.
 
 ## Two-minute exercise
 
-1. Open [the example](examples/example.xlsx) in the inspector. It contains a note at B2, a hidden column C, a hidden row 4 and a veryHidden second worksheet.
-2. Compare [the control](examples/values.xlsx). It has a single worksheet with the selected values and no findings for these checks.
+1. Open [the example](https://github.com/DASTA-GmbH/excel-inspector/blob/main/examples/example.xlsx) in the inspector. It contains a note at B2, a hidden column C, a hidden row 4 and a veryHidden second worksheet.
+2. Compare [the control](https://github.com/DASTA-GmbH/excel-inspector/blob/main/examples/values.xlsx). It has a single worksheet with the selected values and no findings for these checks.
 3. Before sending a real workbook, check a copy against the intended disclosure. Zero findings do not establish that it is safe to share.
 
 ## Browser
@@ -56,4 +58,4 @@ To regenerate the examples in a development environment with openpyxl, run tests
 
 ## Credits
 
-DASTA GmbH. AI-assisted implementation and synthetic examples. Code under [Apache 2.0](LICENSE). The two synthetic workbooks and their embedded copies are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Excel is a Microsoft product. This project is independent.
+DASTA GmbH. AI-assisted implementation and synthetic examples. Code under [Apache 2.0](https://github.com/DASTA-GmbH/excel-inspector/blob/main/LICENSE). The two synthetic workbooks and their embedded copies are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Excel is a Microsoft product. This project is independent.
